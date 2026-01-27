@@ -7,8 +7,6 @@ import Box from '@mui/material/Box';
 // project imports
 import LogoSection from '../LogoSection';
 import SearchSection from './SearchSection';
-import ProfileSection from './ProfileSection';
-import NotificationSection from './NotificationSection';
 
 import { handlerDrawerOpen, useGetMenuMaster } from 'api/menu';
 
@@ -64,11 +62,9 @@ export default function Header() {
       <Box sx={{ flexGrow: 1 }} />
       <Box sx={{ flexGrow: 1 }} />
 
-      {/* notification */}
-      <NotificationSection />
+      {/* notification removed */}
 
-      {/* profile */}
-      <ProfileSection />
+      {/* profile removed */}
     </>
   );
 }
