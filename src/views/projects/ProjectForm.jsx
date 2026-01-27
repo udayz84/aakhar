@@ -323,8 +323,8 @@ export default function ProjectForm() {
 
           {/* Dates */}
           <Card>
-            <CardContent>
-              <Typography variant="h6" gutterBottom>
+            <CardContent sx={{ pb: 4 }}>
+              <Typography variant="h6" gutterBottom sx={{ mb: 2 }}>
                 Important Dates
               </Typography>
               <Grid container spacing={2}>
@@ -333,7 +333,13 @@ export default function ProjectForm() {
                     name="poWoLoADate"
                     control={control}
                     render={({ field }) => (
-                      <TextField {...field} fullWidth label="PO/WO/LOA Date" type="date" />
+                      <TextField
+                        {...field}
+                        fullWidth
+                        label="PO/WO/LOA Date"
+                        type="date"
+                        InputLabelProps={{ shrink: true }}
+                      />
                     )}
                   />
                 </Grid>
@@ -342,7 +348,13 @@ export default function ProjectForm() {
                     name="workStartDate"
                     control={control}
                     render={({ field }) => (
-                      <TextField {...field} fullWidth label="Work Start Date" type="date" />
+                      <TextField
+                        {...field}
+                        fullWidth
+                        label="Work Start Date"
+                        type="date"
+                        InputLabelProps={{ shrink: true }}
+                      />
                     )}
                   />
                 </Grid>
@@ -356,6 +368,7 @@ export default function ProjectForm() {
                         fullWidth
                         label="Completion Date (as per LOA)"
                         type="date"
+                        InputLabelProps={{ shrink: true }}
                       />
                     )}
                   />
@@ -370,6 +383,7 @@ export default function ProjectForm() {
                         fullWidth
                         label="Latest Completion Date"
                         type="date"
+                        InputLabelProps={{ shrink: true }}
                       />
                     )}
                   />
@@ -384,6 +398,7 @@ export default function ProjectForm() {
                         fullWidth
                         label="Final Completion Date"
                         type="date"
+                        InputLabelProps={{ shrink: true }}
                       />
                     )}
                   />
